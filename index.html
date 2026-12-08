@@ -2055,7 +2055,7 @@ function importData(d){
     .then(function(){return{added:added,skipped:skipped}});
 }
 /* ===================== nuvem: Supabase (REST + Auth, sem SDK) ===================== */
-var SB={url:'__SUPABASE_URL__',key:'__SUPABASE_ANON_KEY__'};
+var SB={url:'https://ceozemharnfxwargqhcg.supabase.co',key:'sb_publishable_aP8gzItKoivUgkkSrvc4oQ_wUMD-xDK'};
 var AUTH={token:'',refresh:'',expires:0,email:'',userId:''};
 function nuvemConfigurada(){return !!(SB.url&&SB.url.indexOf('http')===0&&SB.key)}
 function logado(){return !!(AUTH.token&&AUTH.userId)}
