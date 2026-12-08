@@ -1,0 +1,20 @@
+{
+  "name": "Ezato",
+  "short_name": "Ezato",
+  "description": "Registro rápido de despesas pessoais por voz, com interpretação automática e mensagem pronta para compartilhar.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "id": "ezato",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0C1226",
+  "theme_color": "#0C1226",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
